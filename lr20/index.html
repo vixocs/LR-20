@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ЛР №20 - jQuery, События и Анимация</title>
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <script src="script.js" defer></script>
+    
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+            position: relative; /* Обязательно для анимации left/right */
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Лабораторная работа №20: jQuery</h1>
+
+    <div class="section">
+        <h3>1. Метод `.slideToggle()`</h3>
+        <button id="toggle-btn">Скрыть/Показать (Toggle)</button>
+        <div id="box1" class="box" style="background-color: #ffc107;">Box 1</div>
+    </div>
+    
+    <div class="section">
+        <h3>2. Метод `.animate()`</h3>
+        <button id="animate-btn">Запустить анимацию</button>
+        <button id="reset-btn">Сброс</button>
+        <div id="box2" class="box" style="background-color: #dc3545;">Box 2</div>
+    </div>
+    
+    <div class="section">
+        <h3>3. Обработка событий (`.hover()`)</h3>
+        <p>Наведите курсор на поле, чтобы изменить его цвет.</p>
+        <div id="hover-box" class="box" style="width: 200px; height: 50px; line-height: 50px; background-color: #007bff;">Наведи меня!</div>
+    </div>
+
+</body>
+</html>
